@@ -1,0 +1,7 @@
+plugin: netbox.netbox.nb_inventory
+api_endpoint: http://localhost:8000
+token: nbt_LPWTcIEA8Tgv.0vH2qisySFCV0dpLAzUcO8hHJMBRfgr8HHMVd2MJ
+validate_certs: false
+config_context: false
+group_by:
+  - device_roles

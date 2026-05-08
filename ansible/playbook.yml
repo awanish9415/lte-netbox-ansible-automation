@@ -1,0 +1,11 @@
+---
+- name: Generate LTE WAN Configuration
+  hosts: "device_roles_lte-enodeb"
+  gather_facts: no
+  connection: local
+
+  tasks:
+    - name: Generate WAN config file
+      template:
+        src: templates/wan_config.j2
+        dest: "../output/generated_configs/{{ inventory_hostname }}.cfg"
